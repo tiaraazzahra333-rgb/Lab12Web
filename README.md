@@ -1,66 +1,81 @@
 
-# PRAKTIKUM 12 – INTEGRASI API DAN WEB DINAMIS
-## REST API, JSON, HTTP Method, Fetch API, dan AJAX
+# PRAKTIKUM 12
+# INTEGRASI API REST, JSON, FETCH API, DAN AJAX
 
-### IDENTITAS MAHASISWA
-
-| Keterangan | Data |
-|---|---|
-| Nama | Tiara Az Zahra |
-| NIM | 312510070 |
-| Program Studi | Teknik Informatika |
-| Mata Kuliah | Pemrograman Web |
-| Praktikum | 12 |
-| Project | Aplikasi Modular PHP |
+**Mata Kuliah:** Pemrograman Web  
+**Nama:** Tiara Az Zahra  
+**NIM:** 312510070  
+**Program Studi:** Teknik Informatika  
+**Universitas:** Universitas Pelita Bangsa  
 
 ---
 
-# 1. PENDAHULUAN
+## 1. Pendahuluan
 
-Pada Praktikum 12 ini, saya melanjutkan pengembangan aplikasi modular PHP yang sudah dibuat pada Praktikum 10 dan Praktikum 11. Pengembangan dilakukan dengan menambahkan fitur integrasi REST API, penggunaan JSON, serta Fetch API untuk menghubungkan halaman website dengan server.
+Pada Praktikum 12 ini, saya melanjutkan pengembangan aplikasi web dari praktikum sebelumnya dengan menambahkan fitur integrasi API REST, JSON, Fetch API, dan AJAX.
 
-Pada praktikum sebelumnya, aplikasi sudah memiliki fitur pengelolaan artikel, kategori, login, registrasi, dan autentikasi pengguna. Pada praktikum kali ini, aplikasi dikembangkan agar proses pengambilan dan pengiriman data dapat dilakukan secara asynchronous menggunakan JavaScript Fetch API.
+Pada praktikum ini saya mempelajari bagaimana halaman web dapat berkomunikasi dengan server untuk mengambil dan mengirimkan data tanpa harus memuat ulang seluruh halaman. Komunikasi tersebut dilakukan menggunakan Fetch API, sedangkan format data yang digunakan adalah JSON.
 
-Dengan adanya fitur tersebut, data artikel dapat diambil dari server dan ditampilkan pada halaman website tanpa harus memuat ulang seluruh halaman. Selain itu, pengguna yang sudah login dapat menambahkan artikel melalui formulir yang tersedia.
+Implementasi dilakukan pada project pengelolaan artikel yang sudah dibuat sebelumnya. Fitur yang ditambahkan berupa halaman Demo REST API yang dapat digunakan untuk mengambil daftar artikel dan menambahkan artikel baru melalui komunikasi antara browser dan server.
 
-Project ini menggunakan PHP sebagai bahasa pemrograman backend, MySQL/MariaDB sebagai database, JavaScript untuk proses Fetch API, serta Apache sebagai web server melalui XAMPP.
+## 2. Tujuan Praktikum
 
-# 2. TUJUAN PRAKTIKUM
+Tujuan dari praktikum ini adalah:
 
-Tujuan dari pengerjaan Praktikum 12 ini adalah:
+1. Memahami konsep dasar REST API.
+2. Memahami penggunaan JSON sebagai format pertukaran data.
+3. Membuat endpoint API menggunakan PHP.
+4. Memahami penggunaan metode HTTP GET dan POST.
+5. Mengimplementasikan Fetch API menggunakan JavaScript.
+6. Mengambil dan mengirim data tanpa melakukan reload seluruh halaman.
+7. Menerapkan validasi data pada aplikasi.
+8. Memahami penggunaan HTTP status code.
+9. Menerapkan autentikasi pada proses pengiriman data melalui API.
 
-1. Memahami konsep API dan REST API dalam pengembangan aplikasi web.
-2. Memahami penggunaan JSON sebagai format pertukaran data antara client dan server.
-3. Memahami fungsi HTTP method GET dan POST.
-4. Membuat endpoint API menggunakan PHP.
-5. Mengambil data artikel dari server menggunakan Fetch API.
-6. Mengirim data artikel ke server tanpa memuat ulang halaman.
-7. Menerapkan validasi data pada proses pengiriman artikel.
-8. Menerapkan autentikasi agar proses penambahan artikel hanya dapat dilakukan oleh pengguna yang sudah login.
-9. Memeriksa request dan response melalui fitur Network pada Developer Tools browser.
-10. Memastikan data yang dikirim melalui API dapat tersimpan pada database.
+## 3. Alat dan Bahan
 
-# 3. TEKNOLOGI DAN PERANGKAT YANG DIGUNAKAN
+Alat dan bahan yang digunakan dalam pengerjaan praktikum ini antara lain:
 
-| No. | Teknologi/Perangkat | Kegunaan |
-|---|---|---|
-| 1 | PHP | Mengelola proses backend dan endpoint API. |
-| 2 | MySQL/MariaDB | Menyimpan data artikel dan kategori. |
-| 3 | XAMPP | Menjalankan Apache dan MySQL secara lokal. |
-| 4 | Apache | Web server untuk menjalankan aplikasi. |
-| 5 | JavaScript | Mengatur interaksi halaman dan proses Fetch API. |
-| 6 | Fetch API | Mengambil dan mengirim data ke server. |
-| 7 | JSON | Format pertukaran data antara browser dan server. |
-| 8 | HTML | Membuat struktur halaman dan formulir artikel. |
-| 9 | CSS | Mengatur tampilan aplikasi. |
-| 10 | Visual Studio Code | Editor untuk mengembangkan project. |
-| 11 | Google Chrome | Menjalankan aplikasi dan memeriksa request melalui Developer Tools. |
+- Laptop atau komputer.
+- Sistem operasi Windows.
+- XAMPP.
+- Apache Web Server.
+- MySQL atau MariaDB.
+- PHP.
+- HTML.
+- CSS.
+- JavaScript.
+- Visual Studio Code.
+- Google Chrome atau Microsoft Edge.
+- GitHub.
 
-# 4. STRUKTUR PROJECT
+## 4. Teknologi yang Digunakan
 
-Project Praktikum 12 masih menggunakan struktur aplikasi modular dari praktikum sebelumnya. Beberapa bagian ditambahkan untuk mendukung penggunaan REST API dan Fetch API.
+### 4.1 PHP
 
-Struktur utama project:
+PHP digunakan untuk membuat endpoint API, memproses request dari browser, melakukan validasi, serta menghubungkan aplikasi dengan database.
+
+### 4.2 REST API
+
+REST API digunakan sebagai penghubung antara client dan server agar keduanya dapat saling bertukar data melalui HTTP request.
+
+### 4.3 JSON
+
+JSON digunakan sebagai format pertukaran data antara browser dan server. Data yang dikirim maupun diterima disusun dalam bentuk objek atau array JSON.
+
+### 4.4 Fetch API
+
+Fetch API digunakan untuk melakukan komunikasi dengan endpoint API melalui JavaScript. Dengan menggunakan Fetch API, data dapat diambil dan dikirim tanpa harus memuat ulang seluruh halaman.
+
+### 4.5 MySQL
+
+MySQL digunakan untuk menyimpan data artikel dan data lain yang dibutuhkan oleh aplikasi.
+
+## 5. Struktur Project
+
+Project Praktikum 12 merupakan pengembangan dari project praktikum sebelumnya. Beberapa file ditambahkan untuk mendukung penggunaan REST API dan Fetch API.
+
+Struktur bagian utama project adalah sebagai berikut:
 
 ```text
 lab10_php_oop/
@@ -69,121 +84,102 @@ lab10_php_oop/
 │   └── artikel.php
 │
 ├── assets/
-│   ├── css/
-│   ├── js/
-│   │   └── artikel-api.js
-│   └── img/
+│   └── js/
+│       └── artikel-api.js
 │
 ├── class/
-│   ├── Auth.php
-│   ├── Database.php
-│   └── Form.php
 │
 ├── module/
-│   ├── artikel/
-│   │   ├── index.php
-│   │   ├── tambah.php
-│   │   ├── ubah.php
-│   │   ├── hapus.php
-│   │   └── api-demo.php
-│   │
-│   ├── kategori/
-│   └── auth/
+│   └── artikel/
+│       └── api-demo.php
 │
-├── template/
+├── screenshot/
+│   ├── 01-halaman-demo-api.webp
+│   ├── 02-post-artikel-berhasil.webp
+│   ├── 03-get-fetch-muat-ulang.webp
+│   ├── 04-endpoint-get-json.webp
+│   ├── 05-network-fetch-request.webp
+│   ├── 06-network-get-headers-200.webp
+│   ├── 07-network-post-status-201.webp
+│   ├── 08-network-post-headers-201.webp
+│   ├── 09-post-tanpa-login-401.webp
+│   └── 10-validasi-html-browser.webp
 │
-├── index.php
+├── config.php
+├── database.sql
 ├── functions.php
+├── index.php
 ├── .htaccess
 └── README.md
 ```
 
-Keterangan beberapa file yang berhubungan dengan Praktikum 12:
+Keterangan file penting:
 
-- `api/artikel.php` merupakan endpoint yang digunakan untuk menerima request dan mengirimkan respons dalam format JSON.
-- `assets/js/artikel-api.js` berisi kode JavaScript untuk mengambil dan mengirim data menggunakan Fetch API.
-- `module/artikel/api-demo.php` merupakan halaman yang menyediakan formulir penambahan artikel dan menampilkan daftar artikel dari API.
-- `class/Database.php` digunakan untuk mengatur koneksi aplikasi dengan database.
-- `class/Auth.php` digunakan untuk mengatur autentikasi pengguna.
-- `index.php` digunakan untuk mengatur routing halaman aplikasi.
+- `api/artikel.php` digunakan sebagai endpoint REST API untuk memproses request artikel.
+- `assets/js/artikel-api.js` berisi kode JavaScript untuk menjalankan Fetch API.
+- `module/artikel/api-demo.php` merupakan halaman demonstrasi penggunaan REST API.
+- `screenshot/` berisi bukti dokumentasi pengerjaan dan pengujian.
+- `config.php` berisi konfigurasi aplikasi dan koneksi database.
+- `index.php` merupakan file utama aplikasi.
 
-# 5. IMPLEMENTASI REST API
+## 6. Implementasi REST API
 
-REST API digunakan sebagai penghubung antara halaman website dengan server. Pada project ini, endpoint artikel dibuat melalui file `api/artikel.php`.
+### 6.1 Pembuatan Endpoint API
 
-Alamat endpoint:
+Endpoint API dibuat pada file `api/artikel.php`.
+
+Endpoint ini bertugas menerima request dari browser, memproses permintaan, berkomunikasi dengan database, dan mengembalikan hasil dalam format JSON.
+
+Alamat endpoint yang digunakan:
 
 ```text
 http://localhost/lab10_php_oop/api/artikel.php
 ```
 
-Endpoint ini digunakan untuk mengambil data artikel dan menerima pengiriman artikel dari halaman demo.
+Metode HTTP yang digunakan pada pengujian utama:
 
-## 5.1 HTTP Method GET
+| Metode | Fungsi |
+|---|---|
+| GET | Mengambil daftar artikel |
+| POST | Menambahkan artikel baru |
 
-Method GET digunakan untuk mengambil data artikel dari database. Ketika halaman Demo REST API dibuka atau tombol Muat Ulang ditekan, JavaScript akan mengirimkan request GET ke endpoint artikel.
+### 6.2 Format Respons JSON
 
-Server kemudian mengambil data artikel dari database dan mengembalikannya dalam bentuk JSON.
+Server memberikan respons dalam format JSON agar data dapat dibaca dan diproses oleh JavaScript.
 
-Contoh bentuk respons JSON:
+Contoh struktur respons ketika pengambilan data berhasil:
 
 ```json
 {
     "success": true,
     "data": [
         {
-            "id": 2,
-            "judul": "Mengenal Teknologi di Era Digital"
+            "id": 1,
+            "judul": "Contoh Artikel"
         }
     ]
 }
 ```
 
-Data yang dikembalikan oleh server kemudian diproses oleh JavaScript dan ditampilkan pada bagian Daftar Artikel.
+Data pada contoh tersebut hanya menggambarkan bentuk respons. Isi data sebenarnya mengikuti artikel yang tersimpan di database.
 
-## 5.2 HTTP Method POST
+## 7. Implementasi Fetch API
 
-Method POST digunakan untuk menambahkan artikel baru ke dalam database.
+### 7.1 Pengambilan Data Menggunakan GET
 
-Prosesnya dimulai ketika pengguna mengisi formulir artikel dan menekan tombol Simpan Artikel. Data yang sudah diisi kemudian dikirimkan ke endpoint API menggunakan Fetch API.
+Metode GET digunakan untuk mengambil daftar artikel dari server.
 
-Data dikirim dalam format JSON sehingga server dapat membaca isi request dan melakukan validasi sebelum menyimpan data ke database.
+Ketika halaman Demo REST API dibuka, JavaScript menjalankan request GET menuju endpoint API. Server kemudian mengambil data artikel dan mengirimkannya kembali dalam format JSON.
 
-Apabila proses berhasil, server memberikan respons dengan status HTTP 201 Created.
+Data yang diterima ditampilkan pada halaman menggunakan JavaScript tanpa perlu melakukan reload seluruh halaman.
 
-## 5.3 Format JSON
+### 7.2 Pengiriman Data Menggunakan POST
 
-JSON merupakan format data yang digunakan untuk pertukaran informasi antara browser dan server.
+Metode POST digunakan untuk mengirimkan data artikel baru ke server.
 
-Pada project ini, JSON digunakan ketika browser meminta daftar artikel dan ketika browser mengirimkan data artikel baru.
+Pengguna mengisi formulir artikel yang tersedia pada halaman Demo REST API. Setelah formulir dikirim, JavaScript mengambil nilai dari setiap kolom dan mengirimkannya ke endpoint menggunakan Fetch API.
 
-Penggunaan JSON mempermudah proses pengolahan data karena strukturnya sederhana dan dapat dibaca oleh JavaScript maupun PHP.
-
-# 6. IMPLEMENTASI FETCH API
-
-Fetch API digunakan untuk melakukan komunikasi antara halaman website dengan endpoint API tanpa harus melakukan pemuatan ulang seluruh halaman.
-
-File JavaScript yang digunakan adalah:
-
-```text
-assets/js/artikel-api.js
-```
-
-Pada halaman Demo REST API, Fetch API digunakan untuk dua proses utama, yaitu mengambil daftar artikel dan mengirimkan data artikel baru.
-
-## 6.1 Mengambil Data Artikel
-
-Ketika halaman demo dibuka, JavaScript menjalankan proses pengambilan data artikel dari endpoint.
-
-Data yang diterima kemudian diubah menjadi objek JavaScript melalui proses pembacaan respons JSON.
-
-Jika data berhasil diterima, daftar artikel akan ditampilkan pada halaman. Jika belum terdapat artikel, halaman menampilkan informasi bahwa belum ada artikel.
-
-## 6.2 Mengirim Data Artikel
-
-Pengiriman data dilakukan melalui formulir Tambah Artikel.
-
-Data yang dikirim meliputi:
+Data yang dimasukkan meliputi:
 
 - Judul artikel.
 - Kategori.
@@ -192,277 +188,246 @@ Data yang dikirim meliputi:
 - Tanggal.
 - Isi artikel.
 
-Setelah tombol Simpan Artikel ditekan, data dikirim menggunakan method POST.
+Apabila data berhasil diproses, server memberikan respons dengan status HTTP 201 Created.
 
-Jika server menerima dan menyimpan data dengan benar, halaman menampilkan pesan bahwa artikel berhasil ditambahkan. Daftar artikel kemudian diperbarui kembali agar data terbaru dapat langsung terlihat.
+Setelah proses penyimpanan berhasil, daftar artikel dimuat kembali sehingga artikel yang baru ditambahkan dapat langsung terlihat pada halaman.
 
-# 7. FITUR YANG BERHASIL DITERAPKAN
+### 7.3 Penanganan Pesan
 
-| No. | Fitur | Keterangan |
-|---|---|---|
-| 1 | Demo REST API | Halaman khusus untuk mencoba integrasi API. |
-| 2 | GET Artikel | Mengambil daftar artikel dari server. |
-| 3 | POST Artikel | Menambahkan artikel melalui Fetch API. |
-| 4 | JSON Response | Server mengirimkan data dalam format JSON. |
-| 5 | Fetch API | Menghubungkan frontend dengan endpoint backend. |
-| 6 | Muat Ulang | Mengambil kembali daftar artikel dari server. |
-| 7 | Validasi Form | Memeriksa kolom wajib sebelum pengiriman. |
-| 8 | Autentikasi | Membatasi penambahan artikel untuk pengguna yang belum login. |
-| 9 | Network Testing | Memeriksa request dan response melalui Developer Tools. |
+Aplikasi memberikan informasi kepada pengguna berdasarkan hasil proses yang dilakukan.
 
-# 8. CARA MENJALANKAN PROJECT
+Beberapa kondisi yang ditangani yaitu:
 
-Berikut langkah-langkah untuk menjalankan aplikasi pada komputer lokal:
+- Ketika data sedang dimuat.
+- Ketika artikel berhasil ditambahkan.
+- Ketika proses penyimpanan gagal.
+- Ketika pengguna belum login.
+- Ketika terjadi kesalahan komunikasi dengan server.
 
-1. Pastikan XAMPP sudah terpasang.
-2. Jalankan XAMPP Control Panel.
-3. Aktifkan Apache dan MySQL.
-4. Pastikan folder project berada di dalam direktori:
+## 8. Validasi dan Keamanan
 
-```text
-C:\xampp3\htdocs\lab10_php_oop
-```
+### 8.1 Validasi Formulir
 
-5. Pastikan database aplikasi sudah tersedia dan konfigurasi koneksi database sesuai dengan pengaturan lokal.
-6. Buka browser Google Chrome.
-7. Masukkan alamat berikut:
+Validasi formulir digunakan untuk membantu memastikan bahwa data yang dimasukkan sudah sesuai sebelum dikirimkan.
+
+Pada formulir terdapat kolom yang wajib diisi, seperti judul artikel dan isi artikel. Apabila kolom wajib belum diisi, browser akan menampilkan peringatan kepada pengguna.
+
+### 8.2 Validasi Server
+
+Selain validasi pada browser, server juga melakukan pemeriksaan terhadap data yang diterima melalui endpoint API.
+
+Pemeriksaan dilakukan untuk memastikan request dan data yang dikirim sesuai dengan ketentuan sebelum diproses lebih lanjut.
+
+### 8.3 Autentikasi Pengguna
+
+Proses pengiriman data melalui metode POST memerlukan pengguna yang sudah login.
+
+Apabila pengguna belum login, server akan menolak request dan memberikan respons HTTP 401 Unauthorized.
+
+Hal ini dilakukan agar proses penambahan artikel tidak dapat dilakukan oleh pengguna yang belum memiliki sesi login.
+
+### 8.4 HTTP Status Code
+
+HTTP status code digunakan untuk menunjukkan hasil pemrosesan request oleh server.
+
+| Status Code | Keterangan |
+|---|---|
+| 200 OK | Request berhasil |
+| 201 Created | Data berhasil dibuat |
+| 400 Bad Request | Request atau data tidak sesuai |
+| 401 Unauthorized | Pengguna belum login |
+| 403 Forbidden | Akses ditolak |
+| 404 Not Found | Data tidak ditemukan |
+| 405 Method Not Allowed | Metode HTTP tidak diizinkan |
+| 500 Internal Server Error | Terjadi kesalahan pada server |
+
+## 9. Langkah Menjalankan Project
+
+Berikut langkah-langkah untuk menjalankan aplikasi:
+
+1. Pastikan XAMPP sudah terinstal pada komputer.
+2. Jalankan Apache dan MySQL melalui XAMPP Control Panel.
+3. Letakkan folder project `lab10_php_oop` di dalam folder `htdocs`.
+4. Pastikan konfigurasi database sudah sesuai dengan pengaturan MySQL.
+5. Siapkan database yang digunakan oleh project.
+6. Jika database belum tersedia, import file SQL project melalui phpMyAdmin.
+7. Buka browser.
+8. Masukkan alamat berikut:
 
 ```text
 http://localhost/lab10_php_oop/
 ```
 
-8. Halaman utama aplikasi akan terbuka.
-9. Pilih menu Demo REST API untuk mencoba fitur integrasi API.
+9. Login menggunakan akun yang sudah terdaftar.
+10. Buka halaman Demo REST API melalui aplikasi.
 
-Alamat halaman demo:
-
-```text
-http://localhost/lab10_php_oop/artikel/api-demo
-```
-
-Alamat endpoint API:
+Untuk mengakses endpoint API secara langsung, gunakan alamat:
 
 ```text
 http://localhost/lab10_php_oop/api/artikel.php
 ```
 
-# 9. PENGUJIAN APLIKASI
+## 10. Pengujian Aplikasi
 
-Pengujian dilakukan untuk memastikan fitur yang sudah dibuat dapat berjalan sesuai dengan tujuan praktikum.
+Pengujian dilakukan secara langsung melalui browser dengan bantuan Developer Tools, khususnya tab Network.
 
-Pengujian dilakukan melalui halaman aplikasi dan Developer Tools pada browser, khususnya bagian Network dengan filter Fetch/XHR.
+### 10.1 Pengujian GET
 
-## 9.1 Pengujian Halaman Demo REST API
+Pengujian GET dilakukan dengan membuka halaman Demo REST API dan menggunakan tombol Muat Ulang.
 
-Halaman Demo REST API berhasil dibuka dan menampilkan formulir untuk menambahkan artikel serta bagian daftar artikel.
+Browser mengirimkan request ke endpoint API untuk mengambil daftar artikel. Hasilnya, data artikel dapat ditampilkan kembali pada halaman.
 
-**Bukti screenshot:**
+### 10.2 Pengujian POST
 
-`01-halaman-demo-api.webp`
+Pengujian POST dilakukan dengan mengisi formulir artikel dan menekan tombol untuk menyimpan data.
 
-## 9.2 Pengujian Penambahan Artikel
+Hasil pengujian menunjukkan bahwa artikel berhasil ditambahkan dan muncul pada daftar artikel.
 
-Pengujian dilakukan dengan mengisi formulir artikel, kemudian menekan tombol Simpan Artikel.
+### 10.3 Pengujian Endpoint JSON
 
-Data artikel berhasil dikirim dan disimpan. Aplikasi menampilkan pesan bahwa artikel berhasil ditambahkan.
+Endpoint API dibuka secara langsung melalui browser untuk melihat respons yang diberikan oleh server.
 
-**Bukti screenshot:**
+Hasilnya, endpoint dapat memberikan data dalam format JSON.
 
-`02-post-artikel-berhasil.webp`
+### 10.4 Pengujian Melalui Network
 
-## 9.3 Pengujian GET Menggunakan Fetch API
+Developer Tools digunakan untuk melihat proses komunikasi antara browser dan server.
 
-Pengujian dilakukan dengan menekan tombol Muat Ulang pada halaman Demo REST API.
+Informasi yang diperiksa meliputi Request URL, Request Method, Status Code, dan Content-Type.
 
-Data artikel berhasil dimuat kembali dari server tanpa harus memuat ulang seluruh halaman.
+Hasil pemeriksaan menunjukkan bahwa request GET mendapatkan status 200 OK dan request POST yang berhasil mendapatkan status 201 Created.
 
-**Bukti screenshot:**
+### 10.5 Pengujian Tanpa Login
 
-`03-get-artikel-berhasil.webp`
+Pengujian dilakukan dengan logout terlebih dahulu, kemudian mencoba melakukan request POST.
 
-## 9.4 Pengujian Endpoint JSON
+Hasilnya, server menolak request karena pengguna belum login dan memberikan status HTTP 401 Unauthorized.
 
-Endpoint API dibuka secara langsung melalui browser untuk memastikan server mengirimkan respons dalam format JSON.
+### 10.6 Pengujian Validasi Formulir
 
-Hasil pengujian menunjukkan bahwa endpoint berhasil mengembalikan data artikel dengan nilai `success` bernilai `true`.
+Pengujian dilakukan dengan membiarkan kolom judul kosong.
 
-**Bukti screenshot:**
+Browser menampilkan peringatan bahwa kolom tersebut wajib diisi. Validasi ini berjalan pada sisi browser sehingga request tidak diteruskan ke server.
 
-`04-endpoint-json.webp`
+## 11. Dokumentasi Bukti Screenshot
 
-## 9.5 Pengujian Request GET pada Network
+Berikut merupakan dokumentasi hasil pengerjaan dan pengujian Praktikum 12. Seluruh bukti screenshot disimpan di dalam folder `screenshot/`.
 
-Pengujian dilakukan melalui Developer Tools dengan membuka tab Network dan memilih filter Fetch/XHR.
+### 11.1 Halaman Demo REST API
 
-Pada hasil pengujian terlihat request menuju `artikel.php` menggunakan Fetch API.
+Screenshot berikut menunjukkan tampilan halaman Demo REST API yang digunakan untuk melakukan pengelolaan artikel.
 
-**Bukti screenshot:**
+![Halaman Demo REST API](screenshot/01-halaman-demo-api.webp)
 
-`05-network-fetch-get.webp`
+### 11.2 POST Artikel Berhasil
 
-## 9.6 Pemeriksaan Headers GET
+Pengujian ini menunjukkan proses penambahan artikel melalui formulir. Setelah data dikirim, aplikasi menampilkan informasi bahwa artikel berhasil ditambahkan.
 
-Pada bagian Headers, terlihat informasi request yang dikirimkan oleh browser.
+![POST Artikel Berhasil](screenshot/02-post-artikel-berhasil.webp)
 
-Hasil pengujian menunjukkan:
+### 11.3 GET Fetch Muat Ulang
 
-| Komponen | Hasil |
-|---|---|
-| Request URL | `/lab10_php_oop/api/artikel.php` |
-| Request Method | GET |
-| Status Code | 200 OK |
-| Content-Type | application/json |
+Pengujian GET dilakukan dengan menggunakan tombol Muat Ulang. Data artikel berhasil diambil kembali menggunakan Fetch API.
 
-Status 200 menunjukkan bahwa server berhasil memproses permintaan pengambilan data.
+![GET Fetch Muat Ulang](screenshot/03-get-fetch-muat-ulang.webp)
 
-**Bukti screenshot:**
+### 11.4 Endpoint GET JSON
 
-`06-get-headers-200.webp`
+Screenshot ini menunjukkan hasil akses endpoint API secara langsung melalui browser. Respons yang diberikan oleh server menggunakan format JSON.
 
-## 9.7 Pengujian Request POST pada Network
+![Endpoint GET JSON](screenshot/04-endpoint-get-json.webp)
 
-Setelah formulir artikel dikirim, request POST muncul pada bagian Network.
+### 11.5 Network Fetch Request
 
-Hasil pengujian menunjukkan bahwa proses pengiriman data berhasil dilakukan melalui Fetch API.
+Pemeriksaan dilakukan melalui tab Network pada Developer Tools untuk melihat request yang dikirim menggunakan Fetch API.
 
-**Bukti screenshot:**
+![Network Fetch Request](screenshot/05-network-fetch-request.webp)
 
-`07-network-post-201.webp`
+### 11.6 Network GET Headers 200
 
-## 9.8 Pemeriksaan Headers POST
+Screenshot berikut menunjukkan detail request GET melalui tab Network. Request berhasil diproses dengan status HTTP 200 OK.
 
-Pada bagian Headers terlihat bahwa browser mengirimkan data menggunakan method POST.
+![Network GET Headers 200](screenshot/06-network-get-headers-200.webp)
 
-Hasil pengujian:
+### 11.7 Network POST Status 201
 
-| Komponen | Hasil |
-|---|---|
-| Request URL | `/lab10_php_oop/api/artikel.php` |
-| Request Method | POST |
-| Status Code | 201 Created |
-| Content-Type | application/json |
+Pengujian POST berhasil dilakukan dan server memberikan status HTTP 201 Created sebagai tanda bahwa data berhasil dibuat.
 
-Status 201 Created menunjukkan bahwa artikel berhasil dibuat oleh server.
+![Network POST Status 201](screenshot/07-network-post-status-201.webp)
 
-**Bukti screenshot:**
+### 11.8 Network POST Headers 201
 
-`08-post-headers-201.webp`
+Screenshot berikut memperlihatkan detail request POST dan informasi status HTTP 201 Created pada bagian Headers.
 
-## 9.9 Pengujian POST Tanpa Login
+![Network POST Headers 201](screenshot/08-network-post-headers-201.webp)
 
-Pengujian dilakukan dengan keluar dari akun terlebih dahulu, kemudian mencoba mengirim artikel melalui formulir Demo REST API.
+### 11.9 POST Tanpa Login 401
 
-Hasil pengujian menunjukkan bahwa server menolak permintaan karena pengguna belum login.
+Pengujian dilakukan ketika pengguna belum login. Server menolak request POST dan memberikan respons HTTP 401 Unauthorized.
 
-Respons yang ditampilkan:
+![POST Tanpa Login 401](screenshot/09-post-tanpa-login-401.webp)
 
-```text
-Silakan login terlebih dahulu.
-```
+### 11.10 Validasi HTML Browser
 
-Pada Network terlihat status HTTP 401 Unauthorized.
+Pengujian validasi dilakukan dengan membiarkan kolom judul kosong. Browser menampilkan peringatan bahwa kolom tersebut wajib diisi.
 
-Pengujian ini menunjukkan bahwa endpoint penambahan artikel sudah menerapkan pembatasan akses berdasarkan status login pengguna.
+![Validasi HTML Browser](screenshot/10-validasi-html-browser.webp)
 
-**Bukti screenshot:**
+## 12. Hasil Pengujian
 
-`09-post-tanpa-login-401.webp`
+Berdasarkan pengujian yang telah dilakukan, diperoleh hasil sebagai berikut:
 
-## 9.10 Pengujian Validasi Form
+| No. | Pengujian | Hasil |
+|---|---|---|
+| 1 | Membuka halaman Demo REST API | Berhasil |
+| 2 | Menambahkan artikel menggunakan POST | Berhasil |
+| 3 | Mengambil data artikel menggunakan GET | Berhasil |
+| 4 | Mengakses endpoint dalam format JSON | Berhasil |
+| 5 | Memeriksa request GET melalui Network | Berhasil, status 200 |
+| 6 | Memeriksa request POST melalui Network | Berhasil, status 201 |
+| 7 | Melakukan POST tanpa login | Ditolak, status 401 |
+| 8 | Validasi kolom judul kosong pada browser | Berhasil |
+| 9 | Membuktikan respons server 400 melalui request API | Belum diuji |
+| 10 | Melampirkan bukti data melalui phpMyAdmin | Belum disertakan |
 
-Pengujian dilakukan dengan mencoba mengirim formulir ketika kolom judul artikel dikosongkan.
+Dari hasil tersebut, fitur utama REST API dan Fetch API sudah dapat dijalankan. Browser berhasil mengambil dan mengirim data melalui endpoint API, serta menerima respons dari server sesuai dengan proses yang dilakukan.
 
-Browser menampilkan pesan:
+Untuk pengujian input kosong, bukti yang tersedia menunjukkan validasi dari sisi browser. Pengujian tersebut belum membuktikan bahwa server mengembalikan status HTTP 400 Bad Request.
 
-```text
-Please fill out this field.
-```
+## 13. Kendala dan Solusi
 
-Pesan tersebut muncul karena kolom judul memiliki aturan wajib diisi pada formulir HTML.
+Selama pengerjaan praktikum, terdapat beberapa hal yang perlu diperhatikan.
 
-Dengan demikian, browser mencegah formulir dikirim ketika data wajib belum dilengkapi.
+### 13.1 Menjalankan Project pada Localhost
 
-Pengujian ini merupakan bukti validasi pada sisi browser. Pengujian ini belum membuktikan respons validasi server dengan status 400 Bad Request.
+Project harus ditempatkan pada folder `htdocs` agar dapat dijalankan melalui Apache.
 
-**Bukti screenshot:**
+Solusinya adalah memastikan lokasi folder project sudah benar dan Apache dalam keadaan aktif.
 
-`10-validasi-html-browser.webp`
+### 13.2 Mengakses Endpoint API
 
-# 10. HASIL PENGUJIAN
+Endpoint API harus menggunakan alamat yang sesuai dengan lokasi project.
 
-Berdasarkan pengujian yang telah dilakukan, berikut rangkuman hasilnya:
+Solusinya adalah memeriksa kembali URL endpoint dan memastikan konfigurasi routing aplikasi sudah berjalan.
 
-| No. | Skenario Pengujian | Hasil | Status |
-|---|---|---|---|
-| 1 | Membuka halaman Demo REST API | Halaman berhasil dibuka | Berhasil |
-| 2 | Mengambil data artikel dengan GET | Data berhasil ditampilkan | Berhasil |
-| 3 | Membuka endpoint JSON | Respons JSON berhasil ditampilkan | Berhasil |
-| 4 | Menambahkan artikel dengan POST | Artikel berhasil disimpan | Berhasil |
-| 5 | Memeriksa request GET | Status 200 OK | Berhasil |
-| 6 | Memeriksa request POST | Status 201 Created | Berhasil |
-| 7 | POST tanpa login | Server menolak dengan status 401 | Berhasil |
-| 8 | Mengosongkan judul artikel | Browser menolak pengiriman formulir | Berhasil pada validasi HTML |
-| 9 | Validasi server dengan status 400 | Belum diuji | Belum dibuktikan |
-| 10 | Pemeriksaan data melalui phpMyAdmin | Belum dilampirkan | Belum dibuktikan |
+### 13.3 Memeriksa Request Fetch API
 
-# 11. KENDALA DAN CARA MENGATASINYA
+Untuk mengetahui apakah request berhasil diproses, diperlukan pemeriksaan melalui Developer Tools.
 
-Selama pengerjaan Praktikum 12, terdapat beberapa kendala yang ditemui.
+Solusinya adalah membuka tab Network, memilih Fetch/XHR, kemudian melihat status request dan respons dari server.
 
-### 11.1 Halaman Demo REST API Tidak Langsung Terbuka
+## 14. Kesimpulan
 
-Pada awal pengujian, halaman Demo REST API sempat mengalami kendala ketika diakses melalui browser.
+Berdasarkan pengerjaan Praktikum 12, saya dapat memahami penggunaan REST API sebagai penghubung antara halaman web dengan server melalui pertukaran data menggunakan format JSON.
 
-Pengecekan dilakukan pada alamat project dan konfigurasi routing. Setelah penyesuaian dilakukan, halaman demo dapat dibuka kembali.
+Pada project ini, endpoint API dibuat menggunakan PHP dan dihubungkan dengan Fetch API melalui JavaScript. Metode GET digunakan untuk mengambil data artikel, sedangkan metode POST digunakan untuk menambahkan artikel baru.
 
-### 11.2 Pengujian Harus Login Terlebih Dahulu
+Dari pengujian yang telah dilakukan, proses pengambilan dan penambahan artikel berhasil dijalankan. Data dapat ditampilkan kembali tanpa harus memuat ulang seluruh halaman. Selain itu, sistem autentikasi juga berhasil membatasi proses penambahan artikel ketika pengguna belum login.
 
-Ketika mencoba menambahkan artikel, aplikasi meminta pengguna untuk login terlebih dahulu.
+Melalui praktikum ini, saya mendapatkan pemahaman mengenai komunikasi antara client dan server, penggunaan HTTP status code, validasi data, serta penerapan Fetch API dalam pengembangan aplikasi web.
 
-Hal tersebut terjadi karena endpoint POST memiliki pembatasan akses. Setelah login menggunakan akun yang sudah terdaftar, proses penambahan artikel dapat dilakukan.
+## 15. Penutup
 
-### 11.3 Menemukan Tab Network pada Developer Tools
+Demikian dokumentasi pengerjaan Praktikum 12 mengenai Integrasi API REST, JSON, Fetch API, dan AJAX.
 
-Pada awalnya, tab Network belum ditemukan karena tombol F12 pada laptop membuka aplikasi lain.
-
-Untuk mengatasinya, Developer Tools dibuka menggunakan kombinasi tombol:
-
-```text
-Ctrl + Shift + I
-```
-
-Setelah Developer Tools terbuka, tab Network dipilih dan filter Fetch/XHR digunakan untuk melihat request API.
-
-### 11.4 Validasi Form Ketika Kolom Kosong
-
-Ketika kolom judul dikosongkan, browser langsung menampilkan pesan bahwa kolom tersebut wajib diisi.
-
-Hal ini menunjukkan bahwa validasi HTML sudah berjalan sebelum request dikirim ke server. Oleh karena itu, hasil tersebut tidak dapat digunakan sebagai bukti respons HTTP 400 dari endpoint API.
-
-# 12. KESIMPULAN
-
-Berdasarkan pengerjaan Praktikum 12, dapat disimpulkan bahwa aplikasi modular PHP yang sudah dibuat pada praktikum sebelumnya berhasil dikembangkan dengan menambahkan integrasi REST API dan Fetch API.
-
-Endpoint artikel dapat digunakan untuk mengambil data menggunakan method GET dan menambahkan data menggunakan method POST. Data yang dikirim dan diterima menggunakan format JSON sehingga proses komunikasi antara browser dan server menjadi lebih terstruktur.
-
-Pengujian melalui Network pada Developer Tools juga menunjukkan bahwa request GET berhasil dengan status 200 OK, sedangkan request POST berhasil dengan status 201 Created.
-
-Selain itu, pengujian tanpa login menunjukkan bahwa server dapat menolak permintaan POST dengan status 401 Unauthorized. Validasi formulir pada sisi browser juga berjalan ketika kolom wajib tidak diisi.
-
-Melalui praktikum ini, saya menjadi lebih memahami bagaimana frontend dan backend saling berkomunikasi menggunakan API, bagaimana data dikirim dalam format JSON, serta bagaimana memeriksa request dan response menggunakan Developer Tools.
-
-# 13. PENUTUP
-
-Demikian dokumentasi Praktikum 12 mengenai Integrasi API dan Web Dinamis menggunakan REST API, JSON, HTTP Method, dan Fetch API.
-
-Project ini merupakan pengembangan dari aplikasi modular PHP yang sudah dibuat pada Praktikum 10 dan Praktikum 11. Dengan penambahan fitur API, aplikasi dapat melakukan pertukaran data antara browser dan server secara asynchronous.
-
-Dokumentasi ini disusun berdasarkan proses pengerjaan dan pengujian yang telah dilakukan pada aplikasi.
-
----
-
-**Nama:** Tiara Az Zahra  
-**NIM:** 312510070  
-**Program Studi:** Teknik Informatika  
-**Mata Kuliah:** Pemrograman Web  
-**Praktikum:** 12
+Project ini merupakan pengembangan dari praktikum sebelumnya dengan penambahan fitur komunikasi data antara browser dan server. Semoga hasil pengerjaan ini dapat menjadi bahan pembelajaran untuk memahami penerapan REST API pada aplikasi web berbasis PHP.
