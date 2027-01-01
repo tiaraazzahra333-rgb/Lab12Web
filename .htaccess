@@ -1,0 +1,13 @@
+<FilesMatch "\\.sql$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Tidak memakai RewriteBase tetap agar project bisa dibuka
+    # baik di /lab10_php_oop maupun di dalam folder project lain.
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.+)$ index.php?route=$1 [QSA,L]
+</IfModule>

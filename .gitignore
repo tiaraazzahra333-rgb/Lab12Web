@@ -1,0 +1,12 @@
+# Editor / operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local logs and temporary files
+*.log
+*.tmp
+
+# Local environment overrides (if added later)
+.env
