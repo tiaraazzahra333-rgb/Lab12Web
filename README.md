@@ -78,7 +78,7 @@ Project Praktikum 12 merupakan pengembangan dari project praktikum sebelumnya. B
 Struktur bagian utama project adalah sebagai berikut:
 
 ```text
-lab10_php_oop/
+Lab12Web/
 │
 ├── api/
 │   └── artikel.php
@@ -93,7 +93,7 @@ lab10_php_oop/
 │   └── artikel/
 │       └── api-demo.php
 │
-├── screenshot/
+├── screenshots/
 │   ├── 01-halaman-demo-api.webp
 │   ├── 02-post-artikel-berhasil.webp
 │   ├── 03-get-fetch-muat-ulang.webp
@@ -118,7 +118,7 @@ Keterangan file penting:
 - `api/artikel.php` digunakan sebagai endpoint REST API untuk memproses request artikel.
 - `assets/js/artikel-api.js` berisi kode JavaScript untuk menjalankan Fetch API.
 - `module/artikel/api-demo.php` merupakan halaman demonstrasi penggunaan REST API.
-- `screenshot/` berisi bukti dokumentasi pengerjaan dan pengujian.
+- `screenshots/` berisi bukti dokumentasi pengerjaan dan pengujian.
 - `config.php` berisi konfigurasi aplikasi dan koneksi database.
 - `index.php` merupakan file utama aplikasi.
 
@@ -247,7 +247,7 @@ Berikut langkah-langkah untuk menjalankan aplikasi:
 
 1. Pastikan XAMPP sudah terinstal pada komputer.
 2. Jalankan Apache dan MySQL melalui XAMPP Control Panel.
-3. Letakkan folder project `lab10_php_oop` di dalam folder `htdocs`.
+3. Letakkan folder project di dalam folder `htdocs`.
 4. Pastikan konfigurasi database sudah sesuai dengan pengaturan MySQL.
 5. Siapkan database yang digunakan oleh project.
 6. Jika database belum tersedia, import file SQL project melalui phpMyAdmin.
@@ -311,67 +311,67 @@ Browser menampilkan peringatan bahwa kolom tersebut wajib diisi. Validasi ini be
 
 ## 11. Dokumentasi Bukti Screenshot
 
-Berikut merupakan dokumentasi hasil pengerjaan dan pengujian Praktikum 12. Seluruh bukti screenshot disimpan di dalam folder `screenshot/`.
+Berikut merupakan dokumentasi hasil pengerjaan dan pengujian Praktikum 12. Seluruh bukti screenshot disimpan di dalam folder `screenshots/`.
 
 ### 11.1 Halaman Demo REST API
 
 Screenshot berikut menunjukkan tampilan halaman Demo REST API yang digunakan untuk melakukan pengelolaan artikel.
 
-![Halaman Demo REST API](./screenshot/01-halaman-demo-api.webp)
+![Halaman Demo REST API](./screenshots/01-halaman-demo-api.webp)
 
 ### 11.2 POST Artikel Berhasil
 
 Pengujian ini menunjukkan proses penambahan artikel melalui formulir. Setelah data dikirim, aplikasi menampilkan informasi bahwa artikel berhasil ditambahkan.
 
-![POST Artikel Berhasil](./screenshot/02-post-artikel-berhasil.webp)
+![POST Artikel Berhasil](./screenshots/02-post-artikel-berhasil.webp)
 
 ### 11.3 GET Fetch Muat Ulang
 
 Pengujian GET dilakukan dengan menggunakan tombol Muat Ulang. Data artikel berhasil diambil kembali menggunakan Fetch API.
 
-![GET Fetch Muat Ulang](./screenshot/03-get-fetch-muat-ulang.webp)
+![GET Fetch Muat Ulang](./screenshots/03-get-fetch-muat-ulang.webp)
 
 ### 11.4 Endpoint GET JSON
 
 Screenshot ini menunjukkan hasil akses endpoint API secara langsung melalui browser. Respons yang diberikan oleh server menggunakan format JSON.
 
-![Endpoint GET JSON](./screenshot/04-endpoint-get-json.webp)
+![Endpoint GET JSON](./screenshots/04-endpoint-get-json.webp)
 
 ### 11.5 Network Fetch Request
 
 Pemeriksaan dilakukan melalui tab Network pada Developer Tools untuk melihat request yang dikirim menggunakan Fetch API.
 
-![Network Fetch Request](./screenshot/05-network-fetch-request.webp)
+![Network Fetch Request](./screenshots/05-network-fetch-request.webp)
 
 ### 11.6 Network GET Headers 200
 
 Screenshot berikut menunjukkan detail request GET melalui tab Network. Request berhasil diproses dengan status HTTP 200 OK.
 
-![Network GET Headers 200](./screenshot/06-network-get-headers-200.webp)
+![Network GET Headers 200](./screenshots/06-network-get-headers-200.webp)
 
 ### 11.7 Network POST Status 201
 
 Pengujian POST berhasil dilakukan dan server memberikan status HTTP 201 Created sebagai tanda bahwa data berhasil dibuat.
 
-![Network POST Status 201](./screenshot/07-network-post-status-201.webp)
+![Network POST Status 201](./screenshots/07-network-post-status-201.webp)
 
 ### 11.8 Network POST Headers 201
 
 Screenshot berikut memperlihatkan detail request POST dan informasi status HTTP 201 Created pada bagian Headers.
 
-![Network POST Headers 201](./screenshot/08-network-post-headers-201.webp)
+![Network POST Headers 201](./screenshots/08-network-post-headers-201.webp)
 
 ### 11.9 POST Tanpa Login 401
 
 Pengujian dilakukan ketika pengguna belum login. Server menolak request POST dan memberikan respons HTTP 401 Unauthorized.
 
-![POST Tanpa Login 401](./screenshot/09-post-tanpa-login-401.webp)
+![POST Tanpa Login 401](./screenshots/09-post-tanpa-login-401.webp)
 
 ### 11.10 Validasi HTML Browser
 
 Pengujian validasi dilakukan dengan membiarkan kolom judul kosong. Browser menampilkan peringatan bahwa kolom tersebut wajib diisi.
 
-![Validasi HTML Browser](./screenshot/10-validasi-html-browser.webp)
+![Validasi HTML Browser](./screenshots/10-validasi-html-browser.webp)
 
 ## 12. Hasil Pengujian
 
